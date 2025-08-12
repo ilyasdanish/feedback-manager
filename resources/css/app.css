@@ -1,0 +1,13 @@
+body {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.btn-products {
+  background-color: blue;
+  color: white;
+  padding: 5px 10px;
+  font-size: 20px;
+}
+
+/*# sourceMappingURL=app.css.map */

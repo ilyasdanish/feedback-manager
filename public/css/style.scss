@@ -1,0 +1,249 @@
+*{
+    box-sizing: border-box;
+}
+$border-color: #ddd;
+$border-color-red: red;
+body{
+    font-size: 16px;
+    line-height: 1.5;
+}
+.top-buttons{
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    width: 100%;
+    overflow: auto;
+    text-align: center;
+    align-items: center;
+    text-wrap: nowrap;
+
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+.btn {
+    padding: 10px 20px;
+    font-size: 26px;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px 5px;
+    border: 0;
+    &-blue{
+        background-color: blue;
+        color: white;
+    }
+    &-black{
+        background-color: black;
+        color: white;
+    }
+    &-green{
+        background-color: green;
+        color: white;
+    }
+    &-red{
+        background-color: darkred;
+        color: white;
+    }
+    &-white{
+        background-color: white;
+        color: black;
+    }
+    &-grey,
+    &-gray{
+        background-color: gray;
+        color: black;
+    }
+    &-small{
+        padding: 5px 8px;
+        font-size: 18px;
+    }
+    &-medium{
+        padding: 8px 12px;
+        font-size: 22px;
+    }
+
+}
+.form-group{
+    margin-bottom: 10px;
+}
+label{
+    font-weight: bold;
+    cursor: pointer;
+}
+textarea,
+select,
+input{
+    border: solid 1px $border-color;
+    padding: 5px 10px;
+    font-size: 22px;
+    display: block;
+    width: 100%;
+}
+.group-inline-fields{
+    display: flex;
+    align-items: center;
+
+    select{
+        &.select-product{
+
+        }
+
+    }
+}
+.form-horizontal{
+    position: relative;
+    padding-top: 50px;
+    h2.title{
+        position: absolute;
+        top: -20px;
+        left: 20px;
+        background-color: white;
+        border: solid 1px #ddd;
+        margin: 0;
+        padding: 5px 20px;
+    }
+}
+#frm_product{
+    width: 100%;
+    max-width: 500px;
+    border: solid 1px #ddd;
+    padding: 50px 20px 20px;
+    text-align: left;
+    display: block;
+    margin: 60px auto 30px;
+
+}
+.container{
+    width: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.err-alert{
+    border-color: $border-color-red;
+}
+
+/* The alert message box */
+.alert {
+    padding: 20px;
+    color: black;
+    background-color: #ddd; /* Red */
+    margin-bottom: 15px;
+    &-danger{
+        color: white;
+        background-color: #f44336; /* Red */
+    }
+    &-success{
+        color: white;
+        background-color: #04AA6D;
+    }
+    &-info {
+        color: white;
+        background-color: #2196F3;
+    }
+    &-warning {
+        color: white;
+        background-color: #ff9800;
+    }
+
+    /* The close button */
+    .closebtn {
+        margin-left: 15px;
+        color: white;
+        font-weight: bold;
+        float: right;
+        font-size: 22px;
+        line-height: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+}
+
+
+
+/* When moving the mouse over the close button */
+.closebtn:hover {
+    color: black;
+}
+
+.action_type {
+    input[type="radio"]
+    + label {
+        background-color: transparent;
+        color: black;
+        border: 1px solid gray;
+
+    }
+    input[type="radio"]:checked
+    + label {
+        background-color: darkgreen;
+        color: white;
+
+    }
+}
+
+.flex{
+    display: flex;
+}
+
+
+// Preloader
+.preloader{
+    display: none;
+    position: relative;
+    text-align: center;
+}
+.lds-facebook {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+.lds-facebook div {
+    display: inline-block;
+    position: absolute;
+    left: 8px;
+    width: 16px;
+    background: #000;
+    animation: lds-facebook 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+}
+.lds-facebook div:nth-child(1) {
+    left: 8px;
+    animation-delay: -0.24s;
+}
+.lds-facebook div:nth-child(2) {
+    left: 32px;
+    animation-delay: -0.12s;
+}
+.lds-facebook div:nth-child(3) {
+    left: 56px;
+    animation-delay: 0;
+}
+@keyframes lds-facebook {
+    0% {
+        top: 8px;
+        height: 64px;
+    }
+    50%, 100% {
+        top: 24px;
+        height: 32px;
+    }
+}
+
+#sync-popup{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    top: 30%;
+}
